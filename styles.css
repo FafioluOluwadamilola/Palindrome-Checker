@@ -44,7 +44,7 @@ h1 {
 
 .container{
     background-color: #ddd5d5;
-    height: 250px;
+    height: auto;
     width: 500px;
     border-radius: 20px;
     text-align: center;
